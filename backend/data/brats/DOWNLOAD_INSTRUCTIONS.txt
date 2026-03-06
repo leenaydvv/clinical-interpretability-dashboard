@@ -1,0 +1,24 @@
+
+MINIMAL BRATS DATASET SETUP
+============================
+
+Option 1: Skip for Now (RECOMMENDED)
+------------------------------------
+Focus on Chest X-ray and Skin Lesion datasets first.
+Brain MRI can be added later if needed.
+
+Option 2: Download Few Cases from Synapse
+-------------------------------------------
+1. Register at: https://www.synapse.org/#!Synapse:syn25829067/wiki/610863
+2. Download only 10-20 training cases (instead of all)
+3. Extract to: data/brats/train/
+4. This gives ~5-10 GB instead of 50-100 GB
+
+Option 3: Use Public Sample NIfTI Files
+-----------------------------------------
+Search for "sample brain MRI nifti" or "brain tumor sample data"
+Some researchers share sample files for testing.
+
+Note: For production, you'll need the full dataset.
+For testing the system, you can skip brain MRI.
+        

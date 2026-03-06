@@ -1,0 +1,51 @@
+
+CHESTX-RAY8 DATASET SETUP - ALL CLASSES
+========================================
+
+⚠️  IMPORTANT: For ALL disease classes (Normal, Pneumonia, Effusion, Infiltration),
+   you need the NIH ChestX-ray8 dataset, not just Kaggle.
+
+Option 1: Complete Minimal - First 2-3 NIH Files (RECOMMENDED)
+---------------------------------------------------------------
+✅ Includes ALL 4 classes (Normal, Pneumonia, Effusion, Infiltration)
+📦 Size: ~6-12 GB (vs 40 GB full)
+
+1. Go to: https://nihcc.app.box.com/v/ChestXray-NIHCC
+2. Download:
+   - images_001.tar.gz (~3-4 GB)
+   - images_002.tar.gz (~3-4 GB)
+   - images_003.tar.gz (~3-4 GB) - optional
+   - Data_Entry_2017.csv (metadata - REQUIRED)
+3. Extract tar files to: data/chestxray8/images/
+4. Place Data_Entry_2017.csv in: data/chestxray8/
+5. Result: ~30,000-40,000 images with all 4 classes
+
+Why this works:
+- NIH dataset is well-distributed across all classes
+- First few files contain all disease types
+- Much smaller than full download (70-80% reduction)
+- Still representative for training
+
+Option 2: Quick Test - Kaggle (Limited to 2 Classes)
+------------------------------------------------------
+⚠️  Only has: Normal, Pneumonia (missing Effusion, Infiltration)
+📦 Size: ~200 MB
+
+1. Go to: https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
+2. Download test folder
+3. Good for: Quick system testing only
+4. Not for: Complete disease classification
+
+Option 3: Full Dataset
+-----------------------
+📦 Size: ~40 GB
+✅ Complete: All classes, all images
+
+1. Download all 12 image tar files from NIH
+2. Full coverage for production use
+
+RECOMMENDED: Option 1 (First 2-3 NIH files)
+- Best balance of size and completeness
+- All 4 classes included
+- Enough for training
+        

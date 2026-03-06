@@ -1,0 +1,136 @@
+{
+  "stability_scores": [
+    {
+      "gradcam": 0.813313721366776,
+      "gradcam_plus": 0.8294056379329868,
+      "saliency": 0.9309289841544424,
+      "integrated_gradients": 0.9600984876572626
+    },
+    {
+      "gradcam": 0.7826223594386565,
+      "gradcam_plus": 0.7803437035569322,
+      "saliency": 0.9518935075969543,
+      "integrated_gradients": 0.9380320191209134
+    },
+    {
+      "gradcam": 0.8269166199487629,
+      "gradcam_plus": 0.8219196993763421,
+      "saliency": 0.9487488431449476,
+      "integrated_gradients": 0.9610117960072943
+    },
+    {
+      "gradcam": 0.8262343079615887,
+      "gradcam_plus": 0.8210037729499426,
+      "saliency": 0.9642751317786857,
+      "integrated_gradients": 0.9680939343120629
+    },
+    {
+      "gradcam": 0.8379217097178551,
+      "gradcam_plus": 0.8208543541941671,
+      "saliency": 0.956213074510147,
+      "integrated_gradients": 0.9500338502182082
+    },
+    {
+      "gradcam": 0.7719711410653612,
+      "gradcam_plus": 0.7725208607761692,
+      "saliency": 0.9472736326522604,
+      "integrated_gradients": 0.9384673357949954
+    },
+    {
+      "gradcam": 0.8428020055535953,
+      "gradcam_plus": 0.8299231603791266,
+      "saliency": 0.9475006300541106,
+      "integrated_gradients": 0.9532794431549231
+    },
+    {
+      "gradcam": 0.8216285985364602,
+      "gradcam_plus": 0.8124420038730327,
+      "saliency": 0.9309265111730898,
+      "integrated_gradients": 0.9446087254566923
+    },
+    {
+      "gradcam": 0.8344423443424722,
+      "gradcam_plus": 0.840954872239299,
+      "saliency": 0.9551529523799304,
+      "integrated_gradients": 0.9590984876121387
+    },
+    {
+      "gradcam": 0.8096540873818191,
+      "gradcam_plus": 0.8184431099662118,
+      "saliency": 0.9521883399407091,
+      "integrated_gradients": 0.9562656452039652
+    },
+    {
+      "gradcam": 0.8330718669040703,
+      "gradcam_plus": 0.8289925759993755,
+      "saliency": 0.9583809904833127,
+      "integrated_gradients": 0.973162219342637
+    },
+    {
+      "gradcam": 0.7993613577104359,
+      "gradcam_plus": 0.8115513170626976,
+      "saliency": 0.9473376416609869,
+      "integrated_gradients": 0.9419910089008533
+    },
+    {
+      "gradcam": 0.8004439813853488,
+      "gradcam_plus": 0.8038598575561614,
+      "saliency": 0.9352855614105153,
+      "integrated_gradients": 0.9466382876790977
+    },
+    {
+      "gradcam": 0.8467184744506734,
+      "gradcam_plus": 0.8413932147804309,
+      "saliency": 0.9523944845846433,
+      "integrated_gradients": 0.9577682830584721
+    },
+    {
+      "gradcam": 0.7771695656126466,
+      "gradcam_plus": 0.7791643083901638,
+      "saliency": 0.950400608391312,
+      "integrated_gradients": 0.9575825521281945
+    },
+    {
+      "gradcam": 0.7778122061350591,
+      "gradcam_plus": 0.7767017654772801,
+      "saliency": 0.9500013848228077,
+      "integrated_gradients": 0.9449823637445627
+    },
+    {
+      "gradcam": 0.8134851772576145,
+      "gradcam_plus": 0.8238616166012387,
+      "saliency": 0.9497094002433022,
+      "integrated_gradients": 0.9539551217428894
+    },
+    {
+      "gradcam": 0.8565196003616868,
+      "gradcam_plus": 0.8563111911278483,
+      "saliency": 0.9384148502336002,
+      "integrated_gradients": 0.9470153744678209
+    },
+    {
+      "gradcam": 0.7946549591441444,
+      "gradcam_plus": 0.7868037586290478,
+      "saliency": 0.9474615388924175,
+      "integrated_gradients": 0.9527626723555697
+    },
+    {
+      "gradcam": 0.798968350221841,
+      "gradcam_plus": 0.8142684179173875,
+      "saliency": 0.9358995311930023,
+      "integrated_gradients": 0.9444141772238331
+    }
+  ],
+  "methods": [
+    "gradcam",
+    "gradcam_plus",
+    "saliency",
+    "integrated_gradients"
+  ],
+  "average_stability": {
+    "gradcam": 0.8132856217248433,
+    "gradcam_plus": 0.8135359599392921,
+    "saliency": 0.947519379965059,
+    "integrated_gradients": 0.9524630892591193
+  }
+}

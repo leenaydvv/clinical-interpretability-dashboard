@@ -1,0 +1,33 @@
+
+MINIMAL ISIC DATASET SETUP
+===========================
+
+Option 1: Kaggle Small Dataset (RECOMMENDED)
+--------------------------------------------
+1. Go to: https://www.kaggle.com/datasets/fanconic/skin-cancer-malignant-vs-benign
+2. Download the dataset (~2-3 GB)
+3. Extract to: data/isic/
+4. Expected structure:
+   data/isic/
+   ├── train/
+   │   ├── benign/
+   │   └── malignant/
+   ├── test/
+   └── metadata.csv
+
+Option 2: ISIC Archive API (Selective Download)
+------------------------------------------------
+1. Go to: https://www.isic-archive.com/
+2. Use filters: benign_malignant = "benign" OR "malignant"
+3. Download first 500-1000 images
+4. Export metadata CSV
+5. Place in: data/isic/
+
+Option 3: ISIC Challenge Data (Smaller)
+-----------------------------------------
+1. Go to: https://challenge.isic-archive.com/data
+2. Download ISIC 2020 training data subset
+3. Extract to: data/isic/
+
+RECOMMENDED: Option 1 (Kaggle) - easiest and smallest
+        
