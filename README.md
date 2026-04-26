@@ -1,6 +1,6 @@
 # Clinical Interpretability Dashboard
 
-A research-grade, full-stack, clinician-centric dashboard for explainable medical imaging diagnosis with multi-modal confirmation using blood reports. This system includes end-to-end machine learning training, evaluation, and deployment pipelines for medical imaging classification.
+A clinician-centric, full-stack platform for explainable medical image diagnosis that integrates imaging insights with blood report validation through a multi-modal framework. The system provides a complete machine learning pipeline, including training, evaluation, and deployment, ensuring accurate, transparent, and clinically reliable diagnostic outcomes.
 
 ## Overview
 
